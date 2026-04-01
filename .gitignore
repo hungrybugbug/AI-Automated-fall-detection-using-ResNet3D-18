@@ -1,0 +1,15 @@
+# Python temporary files
+__pycache__/
+*.py[cod]
+
+# Model weights (if they are very large)
+*.pth
+
+# Local Data and Results
+data/
+detected_clips/
+fall_predictions.csv
+
+# Virtual environments
+venv/
+.env
